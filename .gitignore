@@ -1,0 +1,6 @@
+node_modules/
+output/
+.motion-history/
+__pycache__/
+*.mp4
+*.wav

@@ -1,15 +1,17 @@
-# Motion Palette
+# Motion Palette V4
 
 Created by [Ahmad Abd Elkhabir](https://github.com/Ahmadkhabir) · [MIT License](LICENSE)
 
-Turn a social post into an original motion storyboard using the active company's approved colors. The agent chooses a visual action, card structure and pacing for each message. It can render video when the host provides a renderer.
+Turn a social post into an original motion storyboard using the active company's approved colors. The agent chooses a visual action, card structure and pacing for each message. The included renderer exports a vertical video, cover and timed scene plan.
 
 ## Quick start
 
 1. Download this repository and name the extracted directory `motion-palette-skill`.
 2. Add the directory to your agent's skills folder, keeping [SKILL.md](SKILL.md), references and scripts together.
 3. Give the host read access to the active company's approved brand profile. Map its palette to background, primary, ink, highlight and card. The skill also handles smaller palettes.
-4. Try the [sample brief](EXAMPLES.md). Connect a rendering tool for MP4 export. Recent post history is optional.
+4. Follow the [render guide](RENDER.md) to run the [Arabic script](examples/brief.json) or the [English timeline](examples/timed.json).
+
+V4 pairs 100 editorial cards with 11 reusable visual modes. It selects per scene, accepts narration cues, switches brand surfaces, and stores the five latest export patterns locally per brand. The agent can override the automatic draft. External effects are optional.
 
 The package includes design recipes, a local selector, animation helpers and an optional effects adapter. The host supplies account authorization, brand lookup, storage and rendering. Keep real customer records and credentials outside this repository.
 
@@ -37,4 +39,4 @@ node scripts/test.mjs
 
 The host can supply an approved client implementing listTools and callTool. Pass it to [requestEffect](scripts/effects.mjs) with a plan containing needed, approved and toolName, plus a buildArgs callback that validates inputs against the discovered schema. Inspect results before use. If no service is connected, keep animation local. The tests use a mock client.
 
-The [motion helpers](scripts/motion.mjs) provide span(time,start,end), ease(progress), spring(elapsedSeconds) and keys(time,points) for numeric [seconds,value] pairs. A host renderer is required for video export.
+The [motion helpers](scripts/motion.mjs) provide span(time,start,end), ease(progress), spring(elapsedSeconds) and keys(time,points) for numeric [seconds,value] pairs. For custom shots you may also use a host renderer.

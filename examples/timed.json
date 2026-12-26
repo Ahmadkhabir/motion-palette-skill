@@ -1,0 +1,15 @@
+{
+  "company":"paper",
+  "brand":{"company":"paper","id":"ink","colors":{
+    "background":"#121525","ink":"#F8F1DD","card":"#273050","primary":"#FBB059","highlight":"#BC5339"
+  }},
+  "series":"FIELD NOTES",
+  "duration":9,
+  "fps":24,
+  "cover":{"head":"The handoff","items":["Who owns it?"],"sub":"A checklist for teams"},
+  "scenes":[
+    {"start":0,"head":"Start with a question","mode":"type","cues":[[0,"Who"],[0.55,"Who owns"],[1.05,"Who owns it?"]],"sub":"Before the meeting ends"},
+    {"start":3,"head":"Workflow","items":["Task","Owner","Deadline"],"sub":"Confirm each field"},
+    {"start":6,"head":"One final check","mode":"guide","items":["Is the date clear?"],"sub":"Read it back to the team"}
+  ]
+}
