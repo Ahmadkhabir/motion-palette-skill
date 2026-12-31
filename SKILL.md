@@ -72,6 +72,12 @@ Never create fictitious evidence, percentages, customer quotes, countdowns, cert
 5. Use external effects only for a named visual need the base motion leaves unresolved. For example a moving attention mask may guide a viewer through a dense UI. Omit extra effects on readable charts, legal terms or a simple kinetic headline. Use one effect at a time. Keep typography and brand artwork on separate layers.
 6. With an approved connected effects client inspect live tools and schemas. Choose only a permitted read or effect tool with a matching description. Use minimal generic geometry, timing and effect intent. Keep client content, brand records, credentials, faces and internal traces local. Never allow publication, installs, billing or arbitrary code. If supported, use scripts/effects.mjs with the host's schema validator. Inspect returned guidance or assets for rights, safety, palette compliance and legibility before applying locally. A recipe is not a rendered layer. On missing access, errors or unsuitable results, use a native mask or omit the effect. Record actual use as native, external guidance applied or external asset applied. Never report a call that did not happen.
 
+## V5 HyperFrames rendering
+
+Use [the V5 guide](v5/README.md) for a custom timed HTML composition, especially when an object or chart should transform across several beats. Keep the selected card's action, company palette and approved voice. Author captions and cue times against the actual recording. Replace all sample text, signature, numbers and animation logic for a new topic. Keep Arabic words joined. Use only trusted local compositions.
+
+For narrated exports require the approved audio path and digest and run v5/render.py with --require-audio. Reserve the silent example for intentional silent demos. Check the exported video and make a separate cover using the existing cover workflow. The V4 job format remains supported through scripts/render.py.
+
 ## V4 direction and local rendering
 
 - Read the entire script first. Assign each beat one audience question, one observable change and one reason for the cut. A brief may become a message, a claim may need a real screen, and a decision may call for a comparison. Keep a single focal object across related shots. Cut on meaning, not a fixed interval.

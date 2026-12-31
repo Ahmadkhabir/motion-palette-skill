@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.local.json
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.ttf
+.hyperframes/

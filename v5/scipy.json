@@ -1,0 +1,92 @@
+{
+  "company": "Example",
+  "brand": {
+    "company": "Example",
+    "id": "gold",
+    "colors": {
+      "background": "#0A0A05",
+      "primary": "#C8A43F",
+      "ink": "#ECE6D8",
+      "highlight": "#97702E",
+      "card": "#261F18"
+    }
+  },
+  "composition": "scipy.html",
+  "fps": 24,
+  "frames": 904,
+  "audioMode": "silent",
+  "effects": [
+    [
+      1.48,
+      "tap"
+    ],
+    [
+      3.7,
+      "swish"
+    ],
+    [
+      6.4,
+      "tap"
+    ],
+    [
+      9.16,
+      "swish"
+    ],
+    [
+      12.39,
+      "tap"
+    ],
+    [
+      12.9,
+      "tap"
+    ],
+    [
+      13.48,
+      "tap"
+    ],
+    [
+      14.12,
+      "tap"
+    ],
+    [
+      14.7,
+      "tap"
+    ],
+    [
+      15.4,
+      "tap"
+    ],
+    [
+      16.45,
+      "swish"
+    ],
+    [
+      18,
+      "tap"
+    ],
+    [
+      20.4,
+      "tap"
+    ],
+    [
+      22.03,
+      "tap"
+    ],
+    [
+      24.8,
+      "swish"
+    ],
+    [
+      28.7,
+      "tap"
+    ],
+    [
+      29.35,
+      "tap"
+    ],
+    [
+      34.5,
+      "swish"
+    ]
+  ]
+}

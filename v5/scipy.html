@@ -1,0 +1,46 @@
+<!doctype html><html lang="ar"><head><meta charset="utf-8"><script src="gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Arabic';font-weight:700;src:url('NotoSansArabic-Bold.ttf')}
+*{box-sizing:border-box;margin:0}body{background:#0A0A05;color:#ECE6D8;font:bold 58px 'Noto Sans Arabic',sans-serif}
+main{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse 70% 36% at 50% 46%,#261F18,transparent)}
+header,footer{position:absolute;left:94px;width:892px;display:flex;justify-content:space-between;align-items:center;font: bold 32px Arial;letter-spacing:4px}
+header{top:162px;border-bottom:2px solid #97702E;padding-bottom:30px}footer{top:1588px;font-size:26px}b,.gold{color:#C8A43F}
+#progress{background:#C8A43F;height:6px;width:892px;position:absolute;top:230px;left:94px;transform-origin:left}
+.title,.cap,.scene,.sub{position:absolute;width:100%;text-align:center;direction:rtl;line-height:1.55}
+.title{top:324px;font-size:83px}.cap{top:1290px;font-size:52px}.sub{top:108px;font-size:42px;color:#C8A43F}
+.scene{top:544px;height:688px;display:flex;align-items:center;justify-content:center;direction:ltr}
+.num{font: bold 360px Arial;color:#C8A43F}.code{font:bold 52px monospace;text-align:left;direction:ltr;line-height:1.75}
+svg{overflow:visible}svg text{font: bold 52px Arial;fill:#ECE6D8;text-anchor:middle}
+</style></head><body>
+<main data-composition-id="trial" data-width="1080" data-height="1920" data-start="0" data-duration="37.66666666" data-fps="24">
+<header><span><b>AI</b> TOOLS</span><span>09 &nbsp; / &nbsp; SciPy</span></header><div id="progress"></div>
+<footer><span>AHMAD ABDELKHABIR</span><b>● &nbsp; AI TALKS</b></footer>
+<svg width="0" height="0"><defs><linearGradient id="foil" x2="1" y2="1"><stop stop-color="#ECE6D8"/><stop offset=".48" stop-color="#C8A43F"/><stop offset="1" stop-color="#97702E"/></linearGradient>
+<g id="box"><path fill="url(#foil)" d="M-60 -30L0 -60L60 -30V35L0 65L-60 35Z"/><path fill="#97702E" d="M0 0L60 -30V35L0 65Z"/><path stroke="#261F18" stroke-width="4" fill="none" d="M-60 -30L0 0L60 -30M0 0V65"/><path fill="#261F18" d="M-38 -41L22 -11V14L37 6V-19L-23 -49Z"/><path stroke="#261F18" stroke-width="6" d="M-48 19l26 13"/></g></defs></svg>
+</main>
+<script>
+const main=document.querySelector('main'),tl=gsap.timeline({paused:true}),D=904/24;
+window.__timelines={trial:tl};tl.from('#progress',{scaleX:0,duration:D,ease:'none'},0)
+function show(cls,a,b,h){
+let el=document.createElement('div');el.className=cls;el.innerHTML=h;main.append(el);
+tl.fromTo(el,{autoAlpha:0,y:cls=='scene'?45:22},{autoAlpha:1,y:0,duration:.23},a)
+if(b<D)tl.to(el,{autoAlpha:0,y:-20,duration:.13},b-.13);return el}
+const scene=(a,b,h)=>show('scene',a,b,h),svg=h=>'<svg width="900" height="640" viewBox="0 0 900 640">'+h+'</svg>',box=(x,y,s=1)=>'<use href="#box" transform="translate('+x+' '+y+') scale('+s+')"/>'
+;[[0,'متوسط التوصيل'],[3.7,'تحليل الطلبات'],[9.1,'٦ طلبات افتراضية'],[12.25,'مدة التوصيل بالأيام'],[16.35,'K-means'],[19.5,'متوسط كل مجموعة'],[23.5,'إيه سبب الفرق؟'],[26,'مناطق التوصيل'],[28.45,'كود مفتوح المصدر'],[30.25,'بايثون على جهازك'],[34.5,'سبب التأخير']].forEach(([a,h],i,l)=>show('title',a,l[i+1]?.[0]||D,h))
+;[[0,'المتوسط <b>خمس أيام</b>'],[1.53,'ومفيش طلب اتسلّم <b>في خمسة!</b>'],[3.7,'استخدمت <b>SciPy</b>'],[5,'مكتبة في <b>بايثون</b>'],[6.35,'عشان أقسّم الطلبات'],[7.65,'حسب <b>وقت التوصيل</b>'],[9.1,'دي أوقات توصيل'],[10.35,'ست طلبات افتراضية بالأيام'],[12.25,'<b>١</b>　٢　٣　٧　٨　٩'],[16.35,'شغّلت <b>K-means</b>'],[17.96,'واخترت <b>مجموعتين</b>'],[19.5,'متوسط أول مجموعة <b>يومين</b>'],[21.98,'والتانية <b>تمان أيام</b>'],[23.5,'التقسيم ما بيقولش سبب الفرق'],[26,'راجع مثلًا <b>مناطق التوصيل</b>'],[28.45,'الكود <b>مفتوح المصدر</b>'],[30.25,'شغّلت الكود ببايثون'],[32.25,'من غير اشتراك ولا رسوم استخدام'],[34.5,'عشان تعرف سبب التأخير؟']].forEach(([a,h],i,l)=>{let e=show('cap',a,l[i+1]?.[0]||D,h);if(a===12.25){e.dir='ltr';e.style.direction='ltr';e.innerHTML=['١','٢','٣','٧','٨','٩'].map(n=>'<span style="display:inline-block;width:104px">'+n+'</span>').join('');[...e.children].forEach((s,j)=>tl.fromTo(s,{opacity:.36},{opacity:1,color:'#C8A43F',duration:.12},[12.39,12.9,13.48,14.12,14.7,15.4][j]))}})
+let days=[1,2,3,7,8,9]
+scene(0,3.7,svg('<circle cx="450" cy="285" r="236" fill="none" stroke="#97702E" stroke-width="3"/><circle id="dial" cx="450" cy="285" r="236" fill="none" stroke="#C8A43F" stroke-width="17" stroke-dasharray="1484" transform="rotate(-90 450 285)"/><text x="450" y="399" style="font-size:340px;fill:url(#foil)">٥</text>'+days.map((n,i)=>'<g class="dot">'+box(450+(n-5)*96,560,.55)+'</g>').join('')+'<circle cx="450" cy="560" r="33" stroke="#ECE6D8" stroke-width="3" stroke-dasharray="6 6" fill="none"/>'))
+tl.from('#dial',{strokeDashoffset:1484,duration:1.48},0).from('.dot',{opacity:0,y:-90,stagger:.09,duration:.38},1.48)
+scene(3.7,9.1,'<div><div style="font:bold 210px Arial;color:#C8A43F">SciPy</div><div class="code" style="font-size:40px;text-align:center">from scipy.cluster.vq<br>import <b>kmeans2</b></div>'+svg(days.map((n,i)=>'<g class="pack">'+box(115+i*134,120,.82)+'</g>').join('')).replace('height="640"','height="220"').replace('900 640','900 220')+'</div>')
+tl.from('.pack',{x:-180,opacity:0,duration:.44,stagger:.07},4).to('.pack',{x:i=>i<3?-47:47,y:i=>i<3?-32:32,duration:.6},6.4)
+scene(9.1,23.5,svg('<path d="M30 515H870" stroke="#97702E" stroke-width="3"/><g id="split"><path stroke="#C8A43F" stroke-width="4" d="M450 16V620" stroke-dasharray="9 12"/><text id="two" x="229" y="150" style="font-size:142px;fill:#C8A43F">٢</text><text id="eight" x="671" y="150" style="font-size:142px">٨</text></g>'+days.map((n,i)=>{let x=120+i*132;return '<g class="series"><g class="asc">'+box(x,430,.72)+'<rect x="'+(x-30)+'" y="486" height="24" width="60" rx="8" fill="url(#foil)"/></g><text class="label" x="'+x+'" y="596">'+(n.toLocaleString('ar-EG'))+'</text></g>'}).join('')))
+tl.from('.series',{opacity:0,y:-180,stagger:.105,duration:.55,ease:'back.out(1.4)'},9.16)
+days.forEach((n,i)=>{let t=[12.39,12.9,13.48,14.12,14.7,15.4][i];tl.to(document.querySelectorAll('.asc')[i],{y:-n*38,duration:.32},t).from(document.querySelectorAll('.label')[i],{opacity:0,duration:.18},t).to(document.querySelectorAll('.asc rect')[i],{attr:{height:24+n*38},duration:.32},t)})
+tl.to('.series',{x:i=>i<3?-26:26,duration:.55},16.45).from('#split',{opacity:0},16.7).to('.asc',{y:i=>-days[i]*23,duration:.55},18).to('.asc rect',{attr:{height:i=>24+days[i]*23},duration:.55},18).from('#two',{opacity:0,y:44},20.4).from('#eight',{opacity:0,y:44},22.03)
+scene(23.5,28.45,svg('<g transform="rotate(-12 450 320)">'+Array.from({length:8},(_,i)=>'<path stroke="#97702E" opacity=".38" stroke-width="3" d="M'+(70+i*110)+' 40v565 M25 '+(60+i*75)+'h850"/>').join('')+'<path id="route" fill="none" stroke="#C8A43F" stroke-width="14" stroke-linejoin="round" stroke-dasharray="1200" d="M70 510H290V285H620V135H840"/>'+box(70,449,.86)+box(840,74,.86)+'</g><text x="450" y="540" style="font-size:196px">؟</text>'))
+tl.from('#route',{strokeDashoffset:1200,duration:2.7},24.8)
+scene(28.45,34.5,'<div class="code" style="padding:60px 48px;border:3px solid #97702E;border-radius:32px;background:#0A0A05;font-size:44px"><b>● ● ●　　delivery.py</b><br><br><div class="line">days = np.array([<br>　1, 2, 3, 7, 8, 9])</div><div class="line">c, _ = kmeans2(<br>　days.astype(float),<br>　2, minit="points",<br>　seed=42)</div></div>')
+tl.from('.line',{x:-40,opacity:0,duration:.4,stagger:.65},28.7)
+scene(34.5,D,'<div dir="rtl" style="font-size:135px;line-height:1.42"><b>هتبدأ</b><br>بإيه؟</div>')
+tl.to('footer b',{opacity:.7,duration:.5},D-.5)
+</script></body></html>

@@ -1,10 +1,14 @@
-# Motion Palette V4
+# Motion Palette V5
 
 Created by [Ahmad Abd Elkhabir](https://github.com/Ahmadkhabir) · [MIT License](LICENSE)
 
 Turn a social post into an original motion storyboard using the active company's approved colors. The agent chooses a visual action, card structure and pacing for each message. The included renderer exports a vertical video, cover and timed scene plan.
 
-## Quick start
+## HyperFrames rendering
+
+[Run the V5 Arabic demo](v5/README.md) to animate a chart against speech cues, apply the active brand palette and add optional sound effects. V5 accepts custom HTML compositions and checks narration before delivery. Existing V4 jobs still use the original commands below.
+
+## V4 quick start
 
 1. Download this repository and name the extracted directory `motion-palette-skill`.
 2. Add the directory to your agent's skills folder, keeping [SKILL.md](SKILL.md), references and scripts together.

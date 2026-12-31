@@ -1,9 +1,9 @@
 {
   "name": "motion-palette-skill",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "private": true,
   "license": "MIT",
   "engines": {"node": ">=18"},
-  "scripts": {"test":"node scripts/test.mjs && node scripts/direct-test.mjs"},
+  "scripts": {"test":"node scripts/test.mjs && node scripts/direct-test.mjs", "test:v5":"python3 v5/test_v5.py"},
   "dependencies":{"@napi-rs/canvas":"0.1.100"}
 }
