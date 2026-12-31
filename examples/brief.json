@@ -1,4 +1,5 @@
 {
+  "audioMode":"silent",
   "company":"studio",
   "brand":{"company":"studio","id":"paper","colors":{
     "background":"#10283E","ink":"#FFF6E5","card":"#193E55","primary":"#68E5CF","highlight":"#DA8061"

@@ -100,7 +100,7 @@ At 30 fps try 8–14 frames for a reveal, 2–4 frames between related elements 
 
 For frame-driven work, use local progress p = clamp((time - start) / duration, 0, 1). Ease an entrance with 1 - (1 - p)^3. Interpolate position or mask width from the initial state to the destination using that value. Stagger only elements with a reading order. Use a restrained spring for an arrival, linear movement for elapsed time and a shared-object transition for continuity. Keep text stable while it is read. Avoid flashes and continuous competing movement.
 
-Sync to approved narration when present. Keep captions clear of card text. Use licensed sound only. If audio is unavailable, deliver a silent version when appropriate and label it. Never transfer another company's voice or soundtrack.
+Sync to approved narration when present. Keep captions clear of card text. Use licensed sound only. For spoken episodes pass audioMode "narrated", the approved audio path and --require-audio. Stop on missing or failed narration. Never substitute a voice, add filler or fall back to silence. Set audioMode "silent" only for deliberately silent work and omit audio. Never transfer another company's voice or soundtrack.
 
 ### Three possible treatments of one subject
 
@@ -118,7 +118,7 @@ If available, read the last five motion posts for this brand only. Compare openi
 
 Preview the opening, busiest frame, transitions and ending. Watch once muted at phone size. Verify company identity, palette roles, contrast, reading time, RTL, safe areas, factual accuracy, audio sync and final CTA. Fix clipping, collisions, wrong logos and unsupported claims before export.
 
-When rendering is available, render the requested deliverable and inspect the actual output. Default to MP4 H.264 with AAC when audio exists. Verify playback, dimensions, duration and final frame. Always deliver a separate designed cover that shows the central question or outcome. Follow the host's existing approval and scheduling workflow. Generating a video does not authorize publication.
+When rendering is available, render the requested deliverable and inspect the actual output. Use MP4 H.264 with AAC for narrated jobs. Require a successful full render and decode check before using its output. A previous reel in a reused directory does not prove success. Verify playback, dimensions, duration and final frame. Always deliver a separate designed cover that shows the central question or outcome. Follow the host's existing approval and scheduling workflow. Generating a video does not authorize publication.
 
 When rendering is unavailable, return a production-ready timed storyboard with resolved roles, exact copy, layers, keyframes, asset needs and the missing capability. State clearly that no video was rendered. When brand data is missing, mark color roles unresolved and do not export a branded video.
 

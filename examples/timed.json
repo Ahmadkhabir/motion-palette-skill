@@ -1,4 +1,5 @@
 {
+  "audioMode":"silent",
   "company":"paper",
   "brand":{"company":"paper","id":"ink","colors":{
     "background":"#121525","ink":"#F8F1DD","card":"#273050","primary":"#FBB059","highlight":"#BC5339"
