@@ -1,0 +1,4 @@
+platform,account,cohort,id,second,retained_pct
+youtube,demo,short-75-90s-7days,d,0,100
+youtube,demo,short-75-90s-7days,d,2,75
+youtube,demo,short-75-90s-7days,d,5,67

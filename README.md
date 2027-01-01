@@ -1,8 +1,12 @@
-# Motion Palette V5
+# Motion Palette V6
 
 Created by [Ahmad Abd Elkhabir](https://github.com/Ahmadkhabir) · [MIT License](LICENSE)
 
 Turn a social post into an original motion storyboard using the active company's approved colors. The agent chooses a visual action, card structure and pacing for each message. The included renderer exports a vertical video, cover and timed scene plan.
+
+## V6 editorial workflow
+
+[Build the next brief](v6/README.md) for YouTube, Instagram, Facebook, TikTok, LinkedIn, X or Threads. Compare five openings with past results from the same account and format. Add a timed highlight, comparison or sequential reveal to a V5 composition. The bundled YouTube guides and tools are adapted from [Jake Schincariol](https://github.com/Jakeschincariol/youtube-agent-skill) under the [MIT license](v6/youtube/LICENSE). All demo data is synthetic. Analytics and publishing connections belong to the host.
 
 ## HyperFrames rendering
 

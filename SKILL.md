@@ -1,6 +1,6 @@
 ---
 name: motion-palette-skill
-description: Select a Motion Palette card by topic and optionally use external effects. Use when an agent needs to turn a company post, brief, script or carousel into motion graphics, an animated social video, a reel or a motion storyboard. Resolve the active company's approved colors, design original cards and movement around the message, and render or hand off for production. Trigger for موشن جرافيك, ريل متحرك and فيديو كروت.
+description: Plan and improve social videos from past retention data, compare hooks, review packaging and adapt to seven platforms. Select a Motion Palette card by topic and optionally use external effects. Use when an agent needs to turn a company post, brief, script or carousel into motion graphics, an animated social video, a reel or a motion storyboard. Resolve the active company's approved colors, design original cards and movement around the message, and render or hand off for production. Trigger for موشن جرافيك, ريل متحرك and فيديو كروت.
 ---
 
 # Motion Palette
@@ -34,6 +34,10 @@ Use valid approved color values only. With an unlabeled approved list, select th
 Measure text against its actual surface including the final composited background. Target at least 4.5 to 1 for body copy and 3 to 1 for large bold titles and essential graphics. Use the renderer's contrast checker or compute relative luminance. For each sRGB channel divide by 255, then use c/12.92 for c <= 0.04045 and ((c+0.055)/1.055)^2.4 otherwise. L = 0.2126R + 0.7152G + 0.0722B. Contrast = (lighter L + 0.05)/(darker L + 0.05). If primary fails for text, use ink and move primary to decoration. If no approved pair works, request an accessible pair before export. Never convey a difference by color alone.
 
 Bind every generated layer, including captions, charts, cover and end card, to these roles. Preserve original approved photos, packaging and logos. Apply no tint to them without permission.
+
+## V6 editorial workflow
+
+For a new episode read [the V6 guide](v6/README.md) before choosing a card. Use authorized analytics for this account if available. Build the five openings, run the planner and use its output in the script and storyboard. For an approved script or a retry preserve the original asset. Consult only the relevant bundled guides and keep all platform, privacy, voice and brand constraints. Historical results guide experiments and never authorize publishing.
 
 ## 2. Decide what the viewer should see happen
 

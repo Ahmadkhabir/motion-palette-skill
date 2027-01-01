@@ -1,0 +1,11 @@
+{
+  "platform":"youtube","account":"demo","cohort":"short-75-90s-7days","id":"next",
+  "title":"قبل ما تسيب المساعد يبعت عرض السعر","cover":"مين وافق على الخصم؟",
+  "hooks":[
+    {"style":"question","text":"مين وافق على الخصم اللي المساعد بعته للعميل؟"},
+    {"style":"example","text":"تخيل المساعد بعت خصم ٢٠٪ من غير موافقتك"},
+    {"style":"question","text":"لو المساعد غلط في السعر هتعرف إزاي؟"},
+    {"style":"example","text":"خلينا نجرب عرض سعر وهمي مع المساعد"},
+    {"style":"contrast","text":"كتابة العرض خطوة وإرساله قرار"}
+  ]
+}
